@@ -1,0 +1,134 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <!-- Bootstrap 5.3.3 -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   
+  <div class="page">
+
+    <header id="home">
+      <h1 class="site-title">พอร์ตโฟลิโอของฉัน</h1>
+    </header>
+
+    <!-- Sidebar -->
+    <nav class="menu">
+      <a href="#home">หน้าแรก</a>
+      <a href="#skills">ทักษะ</a>
+      <a href="contact.html">ติดต่อ</a>
+    </nav>
+
+    <main>
+
+      <!-- ทักษะ -->
+      <section id="skills">
+        <h2>ทักษะที่กำลังศึกษา</h2>
+
+        <div class="container">
+          <ul class="row list-unstyled">
+
+            <li class="col-12 col-md-4">
+              <div class="card">
+                <div class="card-body">HTML</div>
+              </div>
+            </li>
+
+            <li class="col-12 col-md-4">
+              <div class="card">
+                <div class="card-body">CSS</div>
+              </div>
+            </li>
+
+            <li class="col-12 col-md-4">
+              <div class="card">
+                <div class="card-body">JavaScript</div>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </section>
+
+      <!-- รายวิชา -->
+      <section>
+        <h2>รายวิชาที่ลงทะเบียน</h2>
+
+        <table>
+          <caption>รายวิชาที่ลงทะเบียนภาคเรียนนี้</caption>
+          <thead>
+            <tr>
+              <th scope="col">รหัสวิชา</th>
+              <th scope="col">ชื่อวิชา</th>
+              <th scope="col">หน่วยกิต</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>88726065</td>
+              <td>Front-End Web Development</td>
+              <td>3</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr>
+
+      <!-- ประสบการณ์ -->
+      <section>
+        <h2>ประสบการณ์หรือผลงาน</h2>
+        <ul>
+          <li>พัฒนาเว็บพอร์ตโฟลิโอเบื้องต้นด้วย HTML และ Git</li>
+          <li>ฝึกเขียนโค้ดและโครงสร้างข้อมูล</li>
+        </ul>
+      </section>
+
+      <a href="https://www.buu.ac.th">BUU</a>
+
+      <img src="/images.jpg" alt="description" width="100" height="48">
+
+      <p>
+        ช่องทางติดต่อ:
+        <a href="https://github.com/Kanathip28"
+          target="_blank" rel="noopener noreferrer">
+          GitHub ของฉัน
+        </a>
+      </p>
+
+      <!-- ปุ่ม Transition -->
+      <button class="btn-custom">กดตรงนี้</button>
+
+      <!-- ปุ่มจาก Figma -->
+      <button class="btn-contact">ติดต่อฉัน</button>
+
+      <!-- Loading Spinner สำหรับทดสอบ -->
+      <div class="spinner"></div>
+
+    </main>
+
+    <footer>
+      <p>&copy; 2569 คณาทิพย์</p>
+    </footer>
+   
+  </div>
+   <script src="script.js"></script>
+</body>
+</html>
+
+
+
